@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fondo Abisal · Baja 11.000 metros en batiscafo</title>
+<meta name="description" content="La barra de desplazamiento es el cable de un batiscafo. Baja 11.000 metros, alumbra la oscuridad con tu foco y anota ocho criaturas del fondo del mar.">
+<meta name="author" content="Pepe Alvar">
+<meta name="theme-color" content="#06222c">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="canonical" href="https://virtuanista.github.io/fondo-abisal/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://virtuanista.github.io/fondo-abisal/">
+<meta property="og:title" content="Fondo Abisal">
+<meta property="og:description" content="Baja 11.000 metros en batiscafo. Cuando se acaba la luz del sol, solo ves lo que alumbra tu foco.">
+<meta property="og:image" content="https://virtuanista.github.io/fondo-abisal/portada.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="El foco de un batiscafo naranja alumbra una criatura en la oscuridad del fondo del mar">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fuentes/plantilla-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+
+<svg width="0" height="0" class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-plata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4d7f98"/><stop offset=".55" stop-color="#a9cfd8"/><stop offset="1" stop-color="#5a8796"/></linearGradient>
+    <radialGradient id="g-atolla" cx=".5" cy=".2" r=".85"><stop offset="0" stop-color="#ff8a6a"/><stop offset=".5" stop-color="#c22e3c"/><stop offset="1" stop-color="#6d1230"/></radialGradient>
+    <linearGradient id="g-vampiro" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8433b"/><stop offset=".6" stop-color="#7c2130"/><stop offset="1" stop-color="#4a1226"/></linearGradient>
+    <radialGradient id="g-rape" cx=".5" cy=".3" r=".75"><stop offset="0" stop-color="#8d6f5c"/><stop offset=".6" stop-color="#55402f"/><stop offset="1" stop-color="#2d211c"/></radialGradient>
+    <radialGradient id="g-dumbo" cx=".45" cy=".25" r=".85"><stop offset="0" stop-color="#ffe0c2"/><stop offset=".55" stop-color="#f3a57f"/><stop offset="1" stop-color="#b9605a"/></radialGradient>
+    <radialGradient id="g-pepino" cx=".5" cy=".3" r=".8"><stop offset="0" stop-color="#ff9fb0" stop-opacity=".75"/><stop offset=".7" stop-color="#d93a68" stop-opacity=".8"/><stop offset="1" stop-color="#8c1746" stop-opacity=".9"/></radialGradient>
+    <linearGradient id="g-caracol" gradientUnits="userSpaceOnUse" x1="4" y1="0" x2="222" y2="0"><stop offset="0" stop-color="#f0c9cf" stop-opacity=".25"/><stop offset=".55" stop-color="#f4d3d4" stop-opacity=".85"/><stop offset="1" stop-color="#fff0ec"/></linearGradient>
+    <linearGradient id="g-anfipodo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3df"/><stop offset="1" stop-color="#e0a27c"/></linearGradient>
+    <symbol id="pececillo" viewBox="0 0 40 18"><path d="M2 3 L10 9 L2 15 Z M8 9 C16 1 30 1 38 9 C30 17 16 17 8 9Z"/></symbol>
+  </defs>
+</svg>
+
+<main id="mundo">
+  <header class="superficie">
+    <div class="cielo"></div>
+    <svg class="barco" viewBox="0 0 320 150" aria-hidden="true">
+      <path d="M196 70 L300 14 L306 20 L214 80Z" fill="#e85d1c"/>
+      <path d="M300 14 L310 16 L312 28 L304 26Z" fill="#06303f"/>
+      <path d="M214 38 L300 14" stroke="#06303f" stroke-width="2"/>
+      <path d="M210 82 V36 h7 V82Z" fill="#06303f"/>
+      <path d="M62 86 V54 h86 l10 32Z" fill="#fdfaf0"/><path d="M80 54 V34 h48 l10 20Z" fill="#fdfaf0"/>
+      <path d="M96 34 V12 h4 V34 M100 14 l24 7 -24 7Z" fill="#e85d1c"/>
+      <path d="M86 40 h36 l4 9 H86Z M70 64 h12 v8 H70Z M90 64 h12 v8 H90Z M110 64 h12 v8 h-12Z" fill="#0f5e73"/>
+      <path d="M8 84 H262 L240 134 H44 C26 128 14 108 8 84Z" fill="#e85d1c"/>
+      <path d="M8 84 H262 l-3 9 H11Z" fill="#fdfaf0"/>
+      <text x="62" y="115" fill="#fdfaf0" class="matricula">MARISMA</text>
+    </svg>
+    <div class="olas" aria-hidden="true">
+      <svg class="ola lejos" viewBox="0 0 1600 60" preserveAspectRatio="none"><path d="M0 26 Q50 6 100 26 T200 26 T300 26 T400 26 T500 26 T600 26 T700 26 T800 26 T900 26 T1000 26 T1100 26 T1200 26 T1300 26 T1400 26 T1500 26 T1600 26 V60 H0Z"/></svg>
+      <svg class="ola espuma" viewBox="0 0 1600 60" preserveAspectRatio="none"><path d="M0 22 Q100 48 200 22 T400 22 T600 22 T800 22 T1000 22 T1200 22 T1400 22 T1600 22 V60 H0Z"/></svg>
+      <svg class="ola cerca" viewBox="0 0 1600 60" preserveAspectRatio="none"><path d="M0 34 Q100 60 200 34 T400 34 T600 34 T800 34 T1000 34 T1200 34 T1400 34 T1600 34 V60 H0Z"/></svg>
+    </div>
+    <div class="titular">
+      <h1>Fondo <span>Abisal</span></h1>
+      <p>El batiscafo Candil cuelga de once mil metros de cable. Cuando se acabe el sol, solo verás lo que alumbre tu foco.</p>
+      <button id="empezar" class="boton" type="button">Empezar a bajar</button>
+      <p class="firma">Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a></p>
+    </div>
+  </header>
+
+  <svg class="banco" data-d="75" style="--x:52%" viewBox="0 0 400 180" aria-hidden="true"><use href="#pececillo" x="10" y="60" width="44" height="20"/><use href="#pececillo" x="70" y="24" width="40" height="18"/><use href="#pececillo" x="84" y="84" width="48" height="22"/><use href="#pececillo" x="140" y="52" width="44" height="20"/><use href="#pececillo" x="150" y="118" width="38" height="17"/><use href="#pececillo" x="206" y="22" width="40" height="18"/><use href="#pececillo" x="216" y="80" width="50" height="22"/><use href="#pececillo" x="288" y="54" width="44" height="20"/><use href="#pececillo" x="280" y="116" width="40" height="18"/><use href="#pececillo" x="346" y="84" width="42" height="19"/></svg>
+  <svg class="banco lento" data-d="290" style="--x:14%" viewBox="0 0 400 180" aria-hidden="true"><use href="#pececillo" x="30" y="40" width="34" height="15"/><use href="#pececillo" x="92" y="70" width="36" height="16"/><use href="#pececillo" x="150" y="34" width="32" height="14"/><use href="#pececillo" x="196" y="84" width="36" height="16"/><use href="#pececillo" x="260" y="52" width="34" height="15"/></svg>
+
+  <section class="nota clara" data-d="32" style="--x:7%">
+    <h2>Zona de sol</h2>
+    <p>Aquí vive casi todo lo que conoces del mar. El rojo ya se ha apagado: es el primer color que se traga el agua.</p>
+  </section>
+  <section class="nota" data-d="200" style="--x:40%">
+    <h2>Penumbra</h2>
+    <p>Doscientos metros. Queda un uno por ciento de la luz de arriba, azul y sin sombras.</p>
+  </section>
+  <section class="nota" data-d="480" style="--x:8%">
+    <p>«El casco ha crujido por primera vez. Nadie ha dicho nada, pero todos hemos mirado al techo.»</p>
+    <cite>Cuaderno del Candil</cite>
+  </section>
+  <section class="nota" data-d="1000" style="--x:9%">
+    <h2>Medianoche</h2>
+    <p>Mil metros. El sol no ha llegado nunca hasta aquí. Los destellos que ves son seres vivos.</p>
+  </section>
+  <section class="nota" data-d="1450" style="--x:52%">
+    <p>«Hemos apagado el foco un minuto. Ha sido como estar dentro de un cielo que se mueve.»</p>
+    <cite>Cuaderno del Candil</cite>
+  </section>
+  <section class="nota" data-d="2050" style="--x:10%">
+    <p>Cada centímetro cuadrado del casco soporta ya más de doscientos kilos.</p>
+  </section>
+  <section class="nota" data-d="3000" style="--x:46%">
+    <p>«Nieva. Son restos de vida de la superficie: tardan semanas en caer hasta aquí y son la comida de casi todos.»</p>
+    <cite>Cuaderno del Candil</cite>
+  </section>
+  <section class="nota" data-d="4200" style="--x:9%">
+    <h2>Zona abisal</h2>
+    <p>Has pasado la profundidad media del océano. Más de la mitad del planeta está así de oscura.</p>
+  </section>
+  <section class="nota" data-d="6000" style="--x:44%">
+    <h2>Zona hadal</h2>
+    <p>Se llama así por Hades. Solo existe en las fosas, grietas más hondas que altas son las montañas.</p>
+  </section>
+  <section class="nota" data-d="6800" style="--x:8%">
+    <p>«El agua ha dejado de enfriarse. Tanta presión la calienta un poco.»</p>
+    <cite>Cuaderno del Candil</cite>
+  </section>
+  <section class="nota" data-d="8849" style="--x:36%">
+    <h2>Everest</h2>
+    <p>Si lo hundieras aquí, su cumbre quedaría justo a esta altura del fondo a la superficie: 8.849 metros.</p>
+  </section>
+
+  <svg class="lecho" viewBox="0 0 1440 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 210 C120 170 220 190 340 214 S600 262 760 226 S1040 160 1180 186 S1380 226 1440 200 V460 H0Z" fill="#31483f"/>
+    <path d="M0 262 C180 232 300 270 480 282 S800 250 960 270 S1280 300 1440 262 V460 H0Z" fill="#4d6452"/>
+    <path d="M0 330 C220 300 420 340 640 326 S1100 312 1440 344 V460 H0Z" fill="#64785f"/>
+    <g fill="#22332d"><ellipse cx="180" cy="288" rx="26" ry="13"/><ellipse cx="226" cy="298" rx="13" ry="7"/><ellipse cx="620" cy="300" rx="19" ry="9"/><ellipse cx="1010" cy="296" rx="30" ry="14"/><ellipse cx="1060" cy="306" rx="12" ry="6"/><ellipse cx="430" cy="352" rx="22" ry="9"/><ellipse cx="860" cy="350" rx="16" ry="7"/></g>
+    <path d="M250 370 C400 352 520 392 700 372 S980 352 1120 378" fill="none" stroke="#4a5d49" stroke-width="7" stroke-dasharray="3 9"/>
+    <g><path d="M742 292 V206" stroke="#c9d4c4" stroke-width="5"/><path d="M744 208 H812 L800 224 L812 240 H744Z" fill="#ff7a2e"/><text x="752" y="231" class="matricula" fill="#1b0d04" style="font-size:19px;letter-spacing:.02em">CANDIL</text></g>
+    <g stroke="#e9d9c4" stroke-width="4" fill="none" stroke-linecap="round"><path d="M330 300 q-6 -34 2 -62 M330 262 q-14 -10 -16 -24 M332 252 q12 -8 14 -22"/><path d="M1220 312 q6 -30 -2 -52 M1219 280 q12 -8 14 -20"/></g>
+  </svg>
+</main>
+
+<canvas id="agua" aria-hidden="true"></canvas>
+<canvas id="luz" aria-hidden="true"></canvas>
+
+<div id="cable" aria-hidden="true"></div>
+<div id="escala" aria-hidden="true"></div>
+<div id="batiscafo" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Batiscafo: arrástralo por el cable para cambiar de profundidad" aria-valuemin="0" aria-valuemax="11000" aria-valuenow="0">
+  <svg viewBox="0 0 120 132" aria-hidden="true">
+    <path d="M60 0 V20 M48 22 L60 8 L72 22" stroke="#e85d1c" stroke-width="4" fill="none"/>
+    <g class="lastre"><path d="M34 104 h18 v20 H34Z M68 104 h18 v20 H68Z" fill="#8b989b" stroke="#0b1f27" stroke-width="3"/></g>
+    <path d="M22 112 H98 M34 96 L26 112 M86 96 L94 112" stroke="#0b1f27" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <path d="M94 44 h16 v36 H94Z" fill="#fdfaf0" stroke="#0b1f27" stroke-width="3"/>
+    <circle cx="60" cy="62" r="42" fill="#f26a21" stroke="#0b1f27" stroke-width="3"/>
+    <path d="M24 42 A42 42 0 0 1 96 42Z" fill="#fdfaf0" stroke="#0b1f27" stroke-width="3"/>
+    <circle cx="48" cy="64" r="20" fill="#0b1f27"/><circle cx="48" cy="64" r="14" fill="#8ff0ea"/><path d="M40 60 a10 10 0 0 1 9 -6" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g id="faro"><path d="M14 78 h18 v16 H14 L4 98 V74Z" fill="#fdfaf0" stroke="#0b1f27" stroke-width="3"/><path d="M4 74 V98" stroke="#ffe9a8" stroke-width="5"/></g>
+  </svg>
+</div>
+
+<p id="pista" class="pista" hidden></p>
+<div id="aviso" role="status"></div>
+
+<section id="tocar-fondo" aria-labelledby="t-fondo" hidden>
+  <h2 id="t-fondo">Has tocado fondo</h2>
+  <p>Once mil metros. Sin lastre, el Candil sube solo.</p>
+  <button id="soltar" class="boton" type="button">Soltar lastre</button>
+</section>
+
+<section id="parte" aria-labelledby="t-parte" tabindex="-1" hidden>
+  <h2 id="t-parte">De vuelta al sol</h2>
+  <dl>
+    <div><dt>Profundidad</dt><dd>11<span class="punto">.</span>000 m</dd></div>
+    <div><dt>Bajo el agua</dt><dd id="p-tiempo"></dd></div>
+    <div><dt>Criaturas</dt><dd id="p-criaturas"></dd></div>
+  </dl>
+  <p id="p-texto"></p>
+  <div class="fila"><button id="otra" class="boton" type="button">Volver a bajar</button><button id="p-cuaderno" class="boton hueco" type="button">Ver el cuaderno</button></div>
+</section>
+
+<div id="consola" role="group" aria-label="Instrumentos del batiscafo">
+  <div class="dato grande"><span class="rotulo" id="zona">Superficie</span><span class="cifra"><b id="metros">0</b> m</span></div>
+  <div class="dato"><span class="rotulo">Presión</span><span class="cifra"><b id="presion">1</b> atm</span></div>
+  <div class="dato"><span class="rotulo">Agua</span><span class="cifra"><b id="temperatura">19</b> °C</span></div>
+  <div class="mandos">
+    <button id="abrir-cuaderno" type="button">Cuaderno <b id="cuenta">0/8</b></button>
+    <button id="sonido" type="button" aria-pressed="false">Sonido <b id="son-estado">no</b></button>
+  </div>
+</div>
+
+<dialog id="cuaderno" aria-labelledby="t-cuaderno">
+  <div class="tapa">
+    <h2 id="t-cuaderno">Cuaderno de a bordo</h2>
+    <button id="cerrar" type="button" class="cerrar">Cerrar</button>
+  </div>
+  <p id="resumen"></p>
+  <ol id="lista"></ol>
+  <div class="pie">
+    <p>Hecho por <a href="https://github.com/virtuanista">Pepe Alvar</a>. La expedición es inventada; las criaturas existen.</p>
+    <button id="borrar" type="button">Borrar anotaciones</button>
+  </div>
+</dialog>
+<div id="velo" aria-hidden="true"></div>
+<noscript><p class="sinjs">Para bajar hace falta JavaScript: actívalo y recarga la página.</p></noscript>
+</body>
+</html>

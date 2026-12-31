@@ -1,0 +1,4 @@
+node_modules/
+.codegen/
+.DS_Store
+Thumbs.db
